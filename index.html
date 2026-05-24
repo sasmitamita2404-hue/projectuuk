@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jelajah Rasa Nusantara</title>
+
+    <!-- Bootstrap CSS ONLINE -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- CSS sendiri -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg main-color">
+    <div class="container-fluid">
+        <a class="navbar-brand text-light me-auto" href="#">Jelajah Rasa Nusantara</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active text-light " href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="kuliner.html">Kuliner</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="galeri.html">Galeri</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="kontak.html">
+                        <i class="bi bi-telephone"></i> Kontak
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Banner -->
+<div class="container-fluid banner d-flex align-items-center">
+    <div class="container text-center">
+        <h1 class="fw-bold mb-3">
+                JELAJAH RASA NUSANTARA
+            </h1>
+        <p class="text-light mb-4">Eksplorasi Makanan Berat Khas Indonesia</p>
+    </div>
+</div>
+
+<!-- ABOUT WEBSITE -->
+<section class="container py-5">
+    <div class="row align-items-center">
+
+        <div class="col-md-6">
+            <img src="hero-kuliner.jpeg" class="img-fluid rounded shadow">
+        </div>
+
+        <div class="col-md-6">
+            <h2 class="fw-bold mb-3">
+                Mengenal Kuliner Nusantara
+            </h2>
+
+            <p class="text-secondary">
+                Jelajah Rasa Nusantara adalah website yang membahas berbagai
+                makanan khas Indonesia mulai dari makanan berat, kue tradisional,
+                hingga kuliner tradisional dari berbagai daerah.
+            </p>
+
+            <p class="text-secondary">
+                Di website ini kamu bisa menemukan informasi makanan populer,
+                galeri kuliner, dan berbagai cita rasa khas Indonesia yang unik
+                dan menggugah selera.
+            </p>
+
+            <button class="btn btn-warning mt-2" onclick="showMessage()">
+                Jelajahi Sekarang
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- FITUR -->
+<section class="container-fluid bg-light py-5">
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+            Apa Yang Ada Di Website Ini?
+        </h2>
+
+        <div class="row text-center">
+
+            <div class="col-md-4 mb-4">
+                <div class="p-4 shadow rounded bg-white h-100">
+                    <i class="bi bi-egg-fried display-4 text-warning"></i>
+                    <h4 class="mt-3">Kuliner Tradisional</h4>
+                    <p>
+                        Mengenal makanan khas Indonesia dari berbagai daerah.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="p-4 shadow rounded bg-white h-100">
+                    <i class="bi bi-camera-fill display-4 text-danger"></i>
+                    <h4 class="mt-3">Galeri Makanan</h4>
+                    <p>
+                        Menampilkan foto kuliner Nusantara yang menarik.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="p-4 shadow rounded bg-white h-100">
+                    <i class="bi bi-geo-alt-fill display-4 text-success"></i>
+                    <h4 class="mt-3">Asal Daerah</h4>
+                    <p>
+                        Mengetahui asal-usul makanan khas Indonesia.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROMO -->
+<div class="container-fluid py-5">
+    <div class="container">
+        <h2 class="text-center mb-4 judul-atas">Kuliner Populer</h2>
+
+        <div class="row justify-content-center">
+
+            <!-- Rendang -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="rendang.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Rendang</h5>
+                        <p class="card-text">Rendang adalah olahan daging yang dimasak dalam waktu yang cukup lama sehingga memberikan rasa enak.</p>
+                        <a href="kuliner.html" class="btn btn-promo">Detail</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soto Ayam -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="soto.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Soto Ayam</h5>
+                        <p class="card-text">Soto ayam adalah makanan khas indonesia yang berupa sejenis sup dengan kuah yang berwarna kekuningan.</p>
+                        <a href="kuliner.html" class="btn btn-promo">Detail</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nasi Goreng -->
+            <div class="col-md-3">
+                <div class="card">
+                    <img src="nasigoreng.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Nasi Goreng</h5>
+                        <p class="card-text">Nasi Goreng merupakan sajian nasi yang digoreng di sebuah wajan yang menghasilkan rasa berbeda.</p>
+                        <a href="kuliner.html" class="btn btn-promo">Detail</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- SECTION FOOTER -->
+<footer class="footer-custom text-light py-4 ">
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold text-light">Jelajah Rasa Nusantara</h5>
+                <p class="text-light small">Website kuliner khas indonesia.<br>yang menyajikan makanan tradisional Nusantara</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="fw-bold text-light mb-3">Navigasi</h6>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Kuliner</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Galeri</a></li>
+                    <li><a href="#" class="text-light text-decoration-none">Kontak</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold text-light mb-3">Kontak</h6>
+                <ul class="list-unstyled text-light small">
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl.No. 1237, Mojokerto</li>
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 812 3456 7890</li>
+                    <li><i class="bi bi-envelope-fill me-2"></i>jelajahrasa@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-light small mb-0">
+            &copy; 2026 Jelajah Rasa Nusantara. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    function showMessage() {
+        alert("Selamat Datang di Jelajah Rasa Nusantara!");
+    }
+</script>
+</body>
+</html>
